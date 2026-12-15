@@ -6,6 +6,8 @@
         <record model="res.group" id="group_clamav_malware_warning">
             <field name="name">Antivirus Malware Warning</field>
         </record>
+    </data>
+    <data noupdate="1">
         <record model="ir.cron" id="cron_sync_s3_filestore_cache">
             <field name="interval_number" eval="1"/>
             <field name="interval_type">hours</field>
