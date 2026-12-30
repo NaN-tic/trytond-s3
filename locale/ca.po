@@ -9,3 +9,45 @@ msgstr "L'antivirus ha detectat un problema amb aquest fitxer: %(response)s"
 msgctxt "model:ir.message,text:msg_invalid_configuration"
 msgid "The S3 configuration is invalid: %(error)s"
 msgstr "La configuració d'S3 no és vàlida: %(error)s"
+
+msgctxt "model:ir.message,text:msg_antivirus"
+msgid "Antivirus"
+msgstr "Antivirus"
+
+msgctxt "model:ir.message,text:msg_clamd_invalid_scan_response"
+msgid "Unexpected ClamAV scan response: %(response)s"
+msgstr "Resposta inesperada de ClamAV en escanejar el fitxer: %(response)s"
+
+msgctxt "model:ir.message,text:msg_clamd_invalid_version_response"
+msgid "Unexpected ClamAV VERSION response: %(response)s"
+msgstr "Resposta inesperada de ClamAV a l'ordre VERSION: %(response)s"
+
+msgctxt "model:ir.message,text:msg_clamd_no_response"
+msgid "ClamAV did not return a response."
+msgstr "ClamAV no ha retornat cap resposta."
+
+msgctxt "model:ir.message,text:msg_clamd_unavailable"
+msgid "The antivirus could not process the file."
+msgstr "L'antivirus no ha pogut processar el fitxer."
+
+msgctxt "model:ir.message,text:msg_fernet_key_required"
+msgid ""
+"You must configure cryptography/fernet_key before saving files in the S3 "
+"filestore."
+msgstr ""
+"Cal configurar cryptography/fernet_key abans de desar fitxers al sistema "
+"d'emmagatzematge de fitxers S3."
+
+msgctxt "model:ir.message,text:msg_invalid_clamd_configuration"
+msgid "The s3/clamd setting must be a socket path or host:port."
+msgstr ""
+"El paràmetre s3/clamd ha d'indicar la ruta d'un sòcol o una adreça en el "
+"format host:port."
+
+msgctxt "model:res.group,name:group_clamav_malware_warning"
+msgid "Antivirus Malware Warning"
+msgstr "Avís de programari maliciós de l'antivirus"
+
+msgctxt "selection:ir.cron,method:"
+msgid "S3 - Synchronize Cache"
+msgstr "S3 - Sincronitza la memòria cau"
