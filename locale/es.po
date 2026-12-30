@@ -9,3 +9,45 @@ msgstr "El antivirus ha detectado un problema con este archivo: %(response)s"
 msgctxt "model:ir.message,text:msg_invalid_configuration"
 msgid "The S3 configuration is invalid: %(error)s"
 msgstr "La configuración de S3 no es válida: %(error)s"
+
+msgctxt "model:ir.message,text:msg_antivirus"
+msgid "Antivirus"
+msgstr "Antivirus"
+
+msgctxt "model:ir.message,text:msg_clamd_invalid_scan_response"
+msgid "Unexpected ClamAV scan response: %(response)s"
+msgstr "Respuesta inesperada de ClamAV al escanear el archivo: %(response)s"
+
+msgctxt "model:ir.message,text:msg_clamd_invalid_version_response"
+msgid "Unexpected ClamAV VERSION response: %(response)s"
+msgstr "Respuesta inesperada de ClamAV al comando VERSION: %(response)s"
+
+msgctxt "model:ir.message,text:msg_clamd_no_response"
+msgid "ClamAV did not return a response."
+msgstr "ClamAV no ha devuelto ninguna respuesta."
+
+msgctxt "model:ir.message,text:msg_clamd_unavailable"
+msgid "The antivirus could not process the file."
+msgstr "El antivirus no pudo procesar el archivo."
+
+msgctxt "model:ir.message,text:msg_fernet_key_required"
+msgid ""
+"You must configure cryptography/fernet_key before saving files in the S3 "
+"filestore."
+msgstr ""
+"Debe configurar cryptography/fernet_key antes de guardar archivos en el "
+"sistema de almacenamiento de archivos S3."
+
+msgctxt "model:ir.message,text:msg_invalid_clamd_configuration"
+msgid "The s3/clamd setting must be a socket path or host:port."
+msgstr ""
+"El parámetro s3/clamd debe indicar la ruta de un socket o una dirección en "
+"el formato host:port."
+
+msgctxt "model:res.group,name:group_clamav_malware_warning"
+msgid "Antivirus Malware Warning"
+msgstr "Aviso de software malicioso del antivirus"
+
+msgctxt "selection:ir.cron,method:"
+msgid "S3 - Synchronize Cache"
+msgstr "S3 - Sincronizar la caché"
